@@ -13,6 +13,7 @@
 <img align="left" alt="JavaScript" width="26px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" style="padding-right:10px;" />
 <img align="left" alt="React" width="26px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" style="padding-right:10px;" />
 <img align="left" alt="Next.js" width="26px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" style="padding-right:10px;" />
+<img align="left" alt="Node.js" width="26px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" style="padding-right:10px;" />
 <img align="left" alt="MongoDB" width="26px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" style="padding-right:10px;" />
 <img align="left" alt="PostgreSQL" width="26px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" style="padding-right:10px;" />
 <img align="left" alt="Prisma" width="26px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prisma/prisma-original.svg" style="padding-right:10px;" />
@@ -25,20 +26,21 @@
 
 **👨‍💻 My services** 
 
-Do you need a web/mobile or custom eCommerce website/Shopify development?
-Unlike other full-stack developers, I specialize in working with Shopify and my focus areas are store setups and theme development.<br /><br />
-Did you work with other Developers/Designers who were not able to fix your issues? [Contact me!](https://reactwithcode.com) I can help and if I can't, no worries.<br /> There will be no charges made. I will make sure you are happy with the outcome before getting billed.<br /><br />
-Here are some common tasks I’m asked to help with, but really anything you might need assistance with I can help.
+I build web apps, AI-powered features, and custom eCommerce experiences. I combine full-stack engineering with deep Shopify expertise, so your store can do more than look good: it can automate work, personalize the shopping experience, and scale.<br /><br />
+Did you work with other developers or agencies who couldn't fix your issues? [Contact me!](https://reactwithcode.com) I can help, and if I can't, no worries. There will be no charges made. I will make sure you are happy with the outcome before getting billed.<br /><br />
+Here are some common things I help with, but really anything you need, just ask.
 
-> 🏪 Complete store setups
+> 🤖 AI features and integrations (chatbots, recommendations, content automation)
  > 
-> 🧭 Store migrations (Woo-commerce, Big Commerce ...)
+> ⚡ Workflow automation and custom integrations (ERP, marketplaces, third-party apps)
  > 
-> 🎨 Theme customizations
+> 🏪 Complete Shopify store setups
  > 
-> ⚙️ Third-party app integrations
+> 🧭 Store migrations (WooCommerce, BigCommerce ...)
  > 
-> 🚀 Performance Optimizations
+> 🎨 Theme and custom app development (Liquid, Hydrogen, Remix)
+ > 
+> 🚀 Performance optimization
  > 
 
 
